@@ -2,7 +2,6 @@
 # Ignore node modules
 node_modules/
 # Ignore environment variable files
-.env
 # Ignore log files
 logs/*.log
 # Ignore build output
@@ -13,9 +12,12 @@ build/
 tmp/
 temp/
 # Ignore IDE specific files
-.vscode/
 .idea/
 # Ignore OS generated files
 .DS_Store
 Thumbs.db
 # Ignore coverage reports   
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
